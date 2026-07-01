@@ -22,10 +22,10 @@ export default function Hero() {
       {/* Content */}
       <div className="relative z-10 mx-auto max-w-4xl px-6 text-center">
         <p className="animate-fade-in-up mb-5 text-sm font-semibold uppercase tracking-[0.3em] text-[var(--color-accent)]">
-          Hello, I&apos;m
+          Hello there, I&apos;m
         </p>
         <h1 className="animate-fade-in-up animate-delay-100 mb-6 text-6xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-7xl md:text-9xl">
-          Humphrey
+          Humphrey Swanzy
         </h1>
         <p className="animate-fade-in-up animate-delay-200 mb-12 text-lg font-medium text-gray-300 sm:text-xl">
           Web Developer &amp; Designer
